@@ -1,0 +1,31 @@
+# Model artifacts
+checkpoints/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.safetensors
+
+# Data and generated analysis
+/data/
+/results/
+*.csv
+*.tsv
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.parquet
+*.log
+events.out.tfevents*
+
+# Local development
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.venv/
+*.egg-info/
+/dist/
+/build/

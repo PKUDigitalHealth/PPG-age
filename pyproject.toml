@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppg-age"
+version = "0.1.0"
+description = "AI-PPG age model training with Net1D and Dist Loss"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = [
+    "numba>=0.57",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "PyYAML>=6",
+    "scipy>=1.10",
+    "torch>=2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ppg_age.models" = ["LICENSE"]
+"ppg_age.losses.fast_soft_sort" = ["LICENSE", "third_party/LICENSE"]
